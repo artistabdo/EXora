@@ -3,7 +3,7 @@
 // =====================================
 
 // 🎯 بيانات الدخول
-const LOGIN_EMAIL = "faisal@nece-sa.com";
+const LOGIN_EMAIL = "faisal@ncec-sa.com";
 const LOGIN_PASSWORD = "12345678@@";
 
 // 🎯 بيانات المستخدم
