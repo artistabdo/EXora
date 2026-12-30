@@ -8,9 +8,9 @@ const LOGIN_PASSWORD = "12345678@@";
 
 // 🎯 بيانات المستخدم
 const USER_DATA = {
-    fullName: " فيصل حبيب الله   ",
-    email: "faisal@nece-sa.com",
-    phone: "+966561237530",
+    fullName: " سعد عبدالله بن سليمان    ",
+    email: "saad545.bs@gmail.com",
+    phone: "+966541555533",
     country: "Saudi Arabia"
 };
 
