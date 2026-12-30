@@ -8,7 +8,7 @@ const LOGIN_PASSWORD = "12345678@@";
 
 // 🎯 بيانات المستخدم
 const USER_DATA = {
-    fullName: " سعد عبدالله بن سليمان",
+    fullName: "  سعد عبالله بن سليمان  ",
     email: "saad545.bs@gmail.com",
     phone: "+966541555533",
     country: "Saudi Arabia"
